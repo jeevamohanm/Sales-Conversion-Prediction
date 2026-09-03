@@ -6,7 +6,7 @@ This project predicts whether a lead will be converted into a sale.
 ## Objective
 The objective is to identify potential customers who are likely to convert.
 
-##Tasks
+## Tasks
 
 1. Data Preprocessing
  
