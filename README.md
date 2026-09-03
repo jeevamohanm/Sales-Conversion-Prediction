@@ -29,10 +29,10 @@ Forest, or XGBoost)
 ### 4. Model Evaluation
  
 * Evaluate performance using metrics such as Accuracy, Precision, Recall, F1-
-Score, and ROC-AUC
+Score.
 
 ### 5. Prediction System
-* Use the trained model to predict whether a new lead will convert or not
+* Use the trained model to predict whether a new lead will convert or not.
 
 ## Technologies Used
 - Python
