@@ -1,4 +1,4 @@
-# Sales-Conversion-Prediction
+# Lead-Conversion-Prediction
 
 ## Project Overview
 This project predicts whether a lead will be converted into a sale.
